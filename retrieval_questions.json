@@ -1,0 +1,10 @@
+[
+  {"question": "What accuracy did the lightweight CNN reach?",
+   "relevant": [{"file": "sample_paper_leaf_cnn.pdf", "page": 2}]},
+  {"question": "Which backbone and augmentation does the leaf model use?",
+   "relevant": [{"file": "sample_paper_leaf_cnn.pdf", "page": 1}]},
+  {"question": "Which optimiser trained the vision transformer?",
+   "relevant": [{"file": "sample_paper_crop_transformer.pdf", "page": 1}]},
+  {"question": "How slow is transformer inference on a phone?",
+   "relevant": [{"file": "sample_paper_crop_transformer.pdf", "page": 2}]}
+]
